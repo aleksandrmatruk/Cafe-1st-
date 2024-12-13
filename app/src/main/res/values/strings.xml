@@ -4,4 +4,26 @@
     <string name="username_hint">Имя пользователя</string>
     <string name="password_hint">Пароль</string>
     <string name="sign_in">Войти</string>
+    <string name="greetings">Привет, %s! Что желаете?</string>
+    <string name="tea">Чай</string>
+    <string name="coffee">Кофе</string>
+    <string name="additives_hint">Что добавить в ваш %s?</string>
+    <string name="sugar_cb">Сахар</string>
+    <string name="milk_cb">Молоко</string>
+    <string name="lemon_cb">Лимон</string>
+    <string name="choice_drink_type">Выберите тип напитка:</string>
+    <string name="make_order">Сделать заказ</string>
+
+    <array name="types_of_tea">
+        <item>Черный</item>
+        <item>Зеленый</item>
+    </array>
+
+    <array name="types_of_coffee">
+        <item>Американо</item>
+        <item>Эспрессо</item>
+        <item>Лате</item>
+    </array>
+
+
 </resources>
