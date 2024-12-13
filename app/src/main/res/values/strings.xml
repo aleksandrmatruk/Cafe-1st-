@@ -13,6 +13,10 @@
     <string name="lemon_cb">Лимон</string>
     <string name="choice_drink_type">Выберите тип напитка:</string>
     <string name="make_order">Сделать заказ</string>
+    <string name="user_name_label">Имя:</string>
+    <string name="drink_label">Напиток:</string>
+    <string name="drink_type_label">Тип напитка:</string>
+    <string name="additives_label">Добавки:</string>
 
     <array name="types_of_tea">
         <item>Черный</item>
