@@ -7,7 +7,6 @@
     android:orientation="vertical"
     tools:context=".MainActivity">
 
-
     <ImageView
         android:id="@+id/imageViewLogo"
         android:layout_width="match_parent"
@@ -68,6 +67,5 @@
         android:backgroundTint="@android:color/holo_blue_dark"
         android:text="@string/sign_in"
         android:textColor="@color/white" />
-
 
 </LinearLayout>
